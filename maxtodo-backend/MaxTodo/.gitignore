@@ -1,12 +1,11 @@
-
-# IntelliJ IDEA
+# IntelliJ
 .idea/
 *.iml
 
 # Maven
 target/
 
-# Environment variables and secrets
+# Environment variables
 .env
 .env.*
 !.env.example
@@ -14,6 +13,6 @@ target/
 # Logs
 *.log
 
-# OS files
+# OS
 .DS_Store
 Thumbs.db
